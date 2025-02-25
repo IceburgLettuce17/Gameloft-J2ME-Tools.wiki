@@ -15,7 +15,7 @@ A less common variant of this format store the file count as a 32-bit integer an
 
 ## Minimal Size Format
 
-This is the most barebones format, featuring no header and instead having each file stored sequentially preceeded by a 16-bit integer representing their size. So far, this format has only been found nested within normal offset packs in specific versions of Diamond Rush for the "More Games" section's data.
+This is the most barebones format, featuring no header and instead having each file stored sequentially preceeded by a 16-bit integer representing their size. So far, this format has only been found nested within normal offset packs in a few games for the IGP section's data.
 
 ## Offset and Size Format
 
