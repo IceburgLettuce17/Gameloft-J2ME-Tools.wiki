@@ -41,4 +41,4 @@ The string table contains a header specifying how many bytes it takes up followe
 `int16 String Count`: Amount of strings.  
 `int16[String Count] String Indices`:Indices of each string.
 
-The string table contains the number of strings in the string table followed by the starting index of every str
+The string table contains the number of strings in the string table followed by the starting index of every string. The first string is assumed to be at index 0, and the last index typically points to the end of the string table
